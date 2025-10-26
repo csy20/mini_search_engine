@@ -1,0 +1,1 @@
+Natural language processing combines linguistics, computer science, and machine learning to analyze and generate human language. Applications range from translation to conversational agents.

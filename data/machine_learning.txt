@@ -1,0 +1,1 @@
+Machine learning uses algorithms and statistical models so computer systems can perform tasks without explicit instructions. Training data plays a crucial role in supervised learning.

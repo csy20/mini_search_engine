@@ -1,0 +1,1 @@
+Information retrieval deals with the search, organization, and analysis of information within documents. Modern systems focus on ranking relevance and providing concise answers.

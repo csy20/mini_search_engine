@@ -1,0 +1,1 @@
+Distributed systems coordinate multiple computers to appear as a single coherent system. Challenges include fault tolerance, consensus, and network partition handling.
